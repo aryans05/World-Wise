@@ -8,6 +8,7 @@
   padding: 1rem 2rem;
   border-left: 5px solid var(--color-brand--2);
   cursor: pointer;
+  transition: background-color 0.2s ease;
 }
 
 /* Active city highlight */
@@ -45,6 +46,7 @@
 
 .date {
   font-size: 1.5rem;
+  white-space: nowrap; /* ✅ keeps date inline */
 }
 
 .deleteBtn {
@@ -58,9 +60,58 @@
   font-weight: 400;
   cursor: pointer;
   transition: all 0.2s;
+  flex-shrink: 0; /* ✅ prevents shrinking on small screens */
 }
 
 .deleteBtn:hover {
   background-color: var(--color-brand--1);
   color: var(--color-dark--1);
+}
+
+/* 📱 Mobile screens */
+@media (max-width: 600px) {
+  .cityItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 1.2rem;
+  }
+
+  .cityLink {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .emoji {
+    font-size: 2rem;
+  }
+
+  .name {
+    font-size: 1.5rem;
+  }
+
+  .date {
+    font-size: 1.3rem;
+  }
+
+  .deleteBtn {
+    align-self: flex-end;
+    margin-top: 0.5rem;
+  }
+}
+
+/* 💻 Tablets */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .emoji {
+    font-size: 2.2rem;
+  }
+
+  .name {
+    font-size: 1.6rem;
+  }
+
+  .date {
+    font-size: 1.4rem;
+  }
 }

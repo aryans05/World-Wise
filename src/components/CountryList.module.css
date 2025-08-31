@@ -2,11 +2,37 @@
   width: 100%;
   height: 65vh;
   list-style: none;
-  overflow-y: scroll;
-  overflow-x: hidden;
 
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   align-content: start;
   gap: 1.6rem;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 0.5rem; /* space for scrollbar */
+}
+
+.countryList::-webkit-scrollbar {
+  width: 6px;
+}
+
+.countryList::-webkit-scrollbar-thumb {
+  background: var(--color-dark--1);
+  border-radius: 10px;
+}
+
+/* ✅ Responsive tweaks */
+@media (max-width: 768px) {
+  .countryList {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .countryList {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
 }

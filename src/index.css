@@ -1,8 +1,8 @@
-/* Taken from getting started guide at: https://leafletjs.com/examples/quick-start/ */
+/* Leaflet and fonts imports */
 @import url("https://unpkg.com/leaflet@1.9.4/dist/leaflet.css");
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap");
 
-/* These CSS variables are global, so they are available in all CSS modules */
+/* CSS Variables */
 :root {
   --color-brand--1: #ffb545;
   --color-brand--2: #00c46a;
@@ -15,6 +15,7 @@
   --color-light--3: #d6dee0;
 }
 
+/* Reset & base */
 * {
   margin: 0;
   padding: 0;
@@ -33,6 +34,7 @@ body {
   line-height: 1.6;
 }
 
+/* Form elements */
 label {
   font-size: 1.6rem;
   font-weight: 600;
@@ -50,11 +52,13 @@ textarea {
   transition: all 0.2s;
 }
 
-input:focus {
+input:focus,
+textarea:focus {
   outline: none;
   background-color: #fff;
 }
 
+/* Call-to-action buttons */
 .cta:link,
 .cta:visited {
   display: inline-block;
@@ -66,13 +70,43 @@ input:focus {
   font-weight: 600;
   padding: 1rem 3rem;
   border-radius: 5px;
+  transition: all 0.3s ease;
 }
 
-/*
-"importCSSModule": {
-    "prefix": "csm",
-    "scope": "javascript,typescript,javascriptreact",
-    "body": ["import styles from './${TM_FILENAME_BASE}.module.css'"],
-    "description": "Import CSS Module as `styles`"
-  },
-*/
+/* ---------------- Responsive Styles ---------------- */
+
+/* Medium screens (tablet) */
+@media (max-width: 768px) {
+  label {
+    font-size: 1.4rem;
+  }
+
+  input,
+  textarea {
+    font-size: 1.4rem;
+    padding: 0.7rem 1rem;
+  }
+
+  .cta {
+    font-size: 1.4rem;
+    padding: 0.8rem 2.5rem;
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 480px) {
+  label {
+    font-size: 1.2rem;
+  }
+
+  input,
+  textarea {
+    font-size: 1.2rem;
+    padding: 0.6rem 0.8rem;
+  }
+
+  .cta {
+    font-size: 1.2rem;
+    padding: 0.6rem 2rem;
+  }
+}

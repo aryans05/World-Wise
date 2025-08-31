@@ -4,4 +4,23 @@
   width: 80%;
   margin: 2rem auto;
   font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Medium screens (tablet) */
+@media (max-width: 768px) {
+  .message {
+    font-size: 1.5rem;
+    width: 90%;
+    margin: 1.5rem auto;
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 480px) {
+  .message {
+    font-size: 1.2rem;
+    width: 95%;
+    margin: 1rem auto;
+  }
 }

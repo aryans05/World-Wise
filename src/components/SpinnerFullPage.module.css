@@ -2,4 +2,24 @@
   margin: 2.5rem;
   height: calc(100vh - 5rem);
   background-color: var(--color-dark--1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+/* Medium screens (tablet) */
+@media (max-width: 768px) {
+  .spinnerFullpage {
+    margin: 2rem;
+    height: calc(100vh - 4rem);
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 480px) {
+  .spinnerFullpage {
+    margin: 1.5rem;
+    height: calc(100vh - 3.5rem);
+  }
 }

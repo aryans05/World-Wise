@@ -4,4 +4,24 @@
   overscroll-behavior-y: none;
   display: flex;
   position: relative;
+  flex-direction: row; /* Default layout */
+  transition: padding 0.3s ease;
+}
+
+/* ---------------- Responsive Styles ---------------- */
+
+/* Medium screens (tablet) */
+@media (max-width: 768px) {
+  .app {
+    padding: 1.8rem;
+    flex-direction: column; /* Stack content vertically if needed */
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 480px) {
+  .app {
+    padding: 1.2rem;
+    flex-direction: column; /* Ensure vertical stacking on mobile */
+  }
 }
