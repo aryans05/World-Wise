@@ -1,0 +1,40 @@
+{
+  "cities": [
+    {
+      "cityName": "Ghan",
+      "country": "Australia",
+      "emoji": "🇦🇺",
+      "date": "2025-09-07T18:30:00.000Z",
+      "notes": "Beautiful Place",
+      "position": {
+        "lat": -25.562265014427492,
+        "lng": 133.85742187500003
+      },
+      "id": 1756640867604
+    },
+    {
+      "cityName": "Dalhousie",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2025-09-01T18:30:00.000Z",
+      "notes": "Beautiful Place",
+      "position": {
+        "lat": 32.52828936482526,
+        "lng": 75.98419189453126
+      },
+      "id": 1756640867605
+    },
+    {
+      "cityName": "Chandigarh",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2025-08-03T18:30:00.000Z",
+      "notes": "o",
+      "position": {
+        "lat": 30.72294882477251,
+        "lng": 76.77795410156251
+      },
+      "id": 1756640867606
+    }
+  ]
+}
